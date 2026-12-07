@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://larazeus.com"><img src="https://larazeus.com/images/lara-zeus-boredom.webp" /></a>
+<a href="https://larazeus.com"><img src="https://larazeus.com/images/lara-zeus-boredom.webp?v=1" /></a>
 </p>
 
 <h4 align="center">use Boring Avatars as the default avatar provider in your FilamentPHP v3 application.</h4>
